@@ -1,0 +1,1248 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7,
+          54.173611
+        ]
+      },
+      "properties": {
+        "number": 1,
+        "name": "Mamry",
+        "prng": "Mamry",
+        "prng_id": 77270,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.779444,
+          54.0025
+        ]
+      },
+      "properties": {
+        "number": 2,
+        "name": "Niegocin",
+        "prng": "Niegocin",
+        "prng_id": 86713,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.528333,
+          53.865278
+        ]
+      },
+      "properties": {
+        "number": 3,
+        "name": "Tałty",
+        "prng": "Tałty",
+        "prng_id": 138718,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.733889,
+          53.7575
+        ]
+      },
+      "properties": {
+        "number": 4,
+        "name": "Śniardwy",
+        "prng": "Śniardwy",
+        "prng_id": 137251,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.542778,
+          53.575
+        ]
+      },
+      "properties": {
+        "number": 5,
+        "name": "Nidzkie",
+        "prng": "Nidzkie Jezioro",
+        "prng_id": 86327,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.920278,
+          53.668889
+        ]
+      },
+      "properties": {
+        "number": 6,
+        "name": "Roś",
+        "prng": "Roś",
+        "prng_id": 116770,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8125,
+          54.264167
+        ]
+      },
+      "properties": {
+        "number": 7,
+        "name": "Hańcza",
+        "prng": "Hańcza",
+        "prng_id": 40788,
+        "region": "podlaskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.131111,
+          54.031944
+        ]
+      },
+      "properties": {
+        "number": 8,
+        "name": "Wigry",
+        "prng": "Wigry",
+        "prng_id": 147423,
+        "region": "podlaskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.048056,
+          53.861667
+        ]
+      },
+      "properties": {
+        "number": 9,
+        "name": "Białe Augustowskie",
+        "prng": "Jezioro Białe Augustowskie",
+        "prng_id": 4523,
+        "region": "podlaskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.651667,
+          53.742778
+        ]
+      },
+      "properties": {
+        "number": 10,
+        "name": "Rajgrodzkie",
+        "prng": "Jezioro Rajgrodzkie",
+        "prng_id": 114447,
+        "region": "podlaskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.475833,
+          53.829444
+        ]
+      },
+      "properties": {
+        "number": 11,
+        "name": "Selmęt Wielki",
+        "prng": "Selmęt Wielki",
+        "prng_id": 121230,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.295,
+          53.915278
+        ]
+      },
+      "properties": {
+        "number": 12,
+        "name": "Łaśmiady",
+        "prng": "Łaśmiady",
+        "prng_id": 71486,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.811111,
+          52.9275
+        ]
+      },
+      "properties": {
+        "number": 13,
+        "name": "Siemianowskie",
+        "prng": "Jezioro Siemianowskie",
+        "prng_id": 122170,
+        "region": "podlaskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": [
+          "Siemianówka"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.532778,
+          51.496111
+        ]
+      },
+      "properties": {
+        "number": 14,
+        "name": "Białe Włodawskie",
+        "prng": "Jezioro Białe",
+        "prng_id": 4510,
+        "region": "lubelskie",
+        "type": "jezioro",
+        "aliases": [
+          "Białe"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.644444,
+          50.541944
+        ]
+      },
+      "properties": {
+        "number": 15,
+        "name": "Tarnobrzeskie",
+        "prng": "Jezioro Tarnobrzeskie",
+        "prng_id": 201684,
+        "region": "podkarpackie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.455556,
+          49.381667
+        ]
+      },
+      "properties": {
+        "number": 16,
+        "name": "Solińskie",
+        "prng": "Jezioro Solińskie",
+        "prng_id": 126441,
+        "region": "podkarpackie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": [
+          "Solina"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.711944,
+          49.728056
+        ]
+      },
+      "properties": {
+        "number": 17,
+        "name": "Rożnowskie",
+        "prng": "Jezioro Rożnowskie",
+        "prng_id": 117241,
+        "region": "małopolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.267778,
+          49.440556
+        ]
+      },
+      "properties": {
+        "number": 18,
+        "name": "Czorsztyńskie",
+        "prng": "Jezioro Czorsztyńskie",
+        "prng_id": 20772,
+        "region": "małopolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.070833,
+          49.1975
+        ]
+      },
+      "properties": {
+        "number": 19,
+        "name": "Morskie Oko",
+        "prng": "Morskie Oko",
+        "prng_id": 83345,
+        "region": "małopolskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.056944,
+          49.87
+        ]
+      },
+      "properties": {
+        "number": 20,
+        "name": "Dobczyckie",
+        "prng": "Jezioro Dobczyckie",
+        "prng_id": 24550,
+        "region": "małopolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1975,
+          49.717222
+        ]
+      },
+      "properties": {
+        "number": 21,
+        "name": "Żywieckie",
+        "prng": "Jezioro Żywieckie",
+        "prng_id": 164622,
+        "region": "śląskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.869444,
+          49.932222
+        ]
+      },
+      "properties": {
+        "number": 22,
+        "name": "Goczałkowickie",
+        "prng": "Jezioro Goczałkowickie",
+        "prng_id": 34151,
+        "region": "śląskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.122222,
+          50.722778
+        ]
+      },
+      "properties": {
+        "number": 23,
+        "name": "Turawskie",
+        "prng": "Turawskie Jezioro",
+        "prng_id": 141599,
+        "region": "opolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.267222,
+          50.449444
+        ]
+      },
+      "properties": {
+        "number": 24,
+        "name": "Nyskie",
+        "prng": "Jezioro Nyskie",
+        "prng_id": 90576,
+        "region": "opolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.111111,
+          50.464722
+        ]
+      },
+      "properties": {
+        "number": 25,
+        "name": "Otmuchowskie",
+        "prng": "Otmuchowskie Jezioro",
+        "prng_id": 95799,
+        "region": "opolskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.618889,
+          50.958611
+        ]
+      },
+      "properties": {
+        "number": 26,
+        "name": "Mietkowskie",
+        "prng": "Jezioro Mietkowskie",
+        "prng_id": 80068,
+        "region": "dolnośląskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.693611,
+          50.757778
+        ]
+      },
+      "properties": {
+        "number": 27,
+        "name": "Wielki Staw",
+        "prng": "Wielki Staw",
+        "prng_id": 146311,
+        "region": "dolnośląskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.652222,
+          50.961667
+        ]
+      },
+      "properties": {
+        "number": 28,
+        "name": "Pilchowickie",
+        "prng": "Jezioro Pilchowickie",
+        "prng_id": 101113,
+        "region": "dolnośląskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.975278,
+          51.461389
+        ]
+      },
+      "properties": {
+        "number": 29,
+        "name": "Sulejowskie",
+        "prng": "Jezioro Sulejowskie",
+        "prng_id": 133400,
+        "region": "łódzkie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": [
+          "Zalew Sulejowski"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.668611,
+          51.794722
+        ]
+      },
+      "properties": {
+        "number": 30,
+        "name": "Jeziorsko",
+        "prng": "Jeziorsko",
+        "prng_id": 46792,
+        "region": "łódzkie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.389444,
+          52.618333
+        ]
+      },
+      "properties": {
+        "number": 31,
+        "name": "Włocławskie",
+        "prng": "Jezioro Włocławskie",
+        "prng_id": 149170,
+        "region": "kujawsko-pomorskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.047778,
+          52.453611
+        ]
+      },
+      "properties": {
+        "number": 32,
+        "name": "Zegrzyńskie",
+        "prng": "Jezioro Zegrzyńskie",
+        "prng_id": 160811,
+        "region": "mazowieckie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": [
+          "Zalew Zegrzyński"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.645,
+          52.522222
+        ]
+      },
+      "properties": {
+        "number": 33,
+        "name": "Głuszyńskie",
+        "prng": "Jezioro Głuszyńskie",
+        "prng_id": 33973,
+        "region": "kujawsko-pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.335278,
+          52.572778
+        ]
+      },
+      "properties": {
+        "number": 34,
+        "name": "Gopło",
+        "prng": "Gopło",
+        "prng_id": 34927,
+        "region": "kujawsko-pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.933056,
+          52.408056
+        ]
+      },
+      "properties": {
+        "number": 35,
+        "name": "Powidzkie",
+        "prng": "Jezioro Powidzkie",
+        "prng_id": 109497,
+        "region": "wielkopolskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.606667,
+          52.266389
+        ]
+      },
+      "properties": {
+        "number": 36,
+        "name": "Strykowskie",
+        "prng": "Jezioro Strykowskie",
+        "prng_id": 132226,
+        "region": "wielkopolskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.903611,
+          52.234722
+        ]
+      },
+      "properties": {
+        "number": 37,
+        "name": "Zbąszyńskie",
+        "prng": "Zbąszyńskie",
+        "prng_id": 6535,
+        "region": "wielkopolskie",
+        "type": "jezioro",
+        "aliases": [
+          "Błędno"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.86,
+          52.953611
+        ]
+      },
+      "properties": {
+        "number": 38,
+        "name": "Myśliborskie",
+        "prng": "Myśliborskie Jezioro",
+        "prng_id": 84585,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.268056,
+          53.286667
+        ]
+      },
+      "properties": {
+        "number": 39,
+        "name": "Betyń",
+        "prng": "Wielki Bytyń",
+        "prng_id": 14237,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": [
+          "Wielki Bytyń",
+          "Bytyń Wielki",
+          "Bytyń",
+          "Bytyńskie"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.884444,
+          53.285833
+        ]
+      },
+      "properties": {
+        "number": 40,
+        "name": "Miedwie",
+        "prng": "Miedwie",
+        "prng_id": 79610,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.674722,
+          53.463611
+        ]
+      },
+      "properties": {
+        "number": 41,
+        "name": "Dąbie",
+        "prng": "Dąbie",
+        "prng_id": 21649,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.406111,
+          53.543333
+        ]
+      },
+      "properties": {
+        "number": 42,
+        "name": "Woświn",
+        "prng": "Woświn",
+        "prng_id": 150896,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.543611,
+          53.444444
+        ]
+      },
+      "properties": {
+        "number": 43,
+        "name": "Ińsko",
+        "prng": "Ińsko",
+        "prng_id": 42540,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.903889,
+          53.456111
+        ]
+      },
+      "properties": {
+        "number": 44,
+        "name": "Lubie",
+        "prng": "Lubie",
+        "prng_id": 70148,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.182222,
+          53.594444
+        ]
+      },
+      "properties": {
+        "number": 45,
+        "name": "Drawsko",
+        "prng": "Drawsko",
+        "prng_id": 26159,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7425,
+          53.756111
+        ]
+      },
+      "properties": {
+        "number": 46,
+        "name": "Wielimie",
+        "prng": "Wielimie",
+        "prng_id": 145977,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.145278,
+          54.274444
+        ]
+      },
+      "properties": {
+        "number": 47,
+        "name": "Jamno",
+        "prng": "Jamno",
+        "prng_id": 43648,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.278611,
+          54.343056
+        ]
+      },
+      "properties": {
+        "number": 48,
+        "name": "Bukowo",
+        "prng": "Bukowo",
+        "prng_id": 13453,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.623056,
+          54.540833
+        ]
+      },
+      "properties": {
+        "number": 49,
+        "name": "Wicko",
+        "prng": "Wicko",
+        "prng_id": 145625,
+        "region": "zachodniopomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.110556,
+          54.651944
+        ]
+      },
+      "properties": {
+        "number": 50,
+        "name": "Gardno",
+        "prng": "Gardno",
+        "prng_id": 31708,
+        "region": "pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.409167,
+          54.720556
+        ]
+      },
+      "properties": {
+        "number": 51,
+        "name": "Łebsko",
+        "prng": "Łebsko",
+        "prng_id": 72498,
+        "region": "pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.056944,
+          54.765
+        ]
+      },
+      "properties": {
+        "number": 52,
+        "name": "Żarnowieckie",
+        "prng": "Jezioro Żarnowieckie",
+        "prng_id": 163291,
+        "region": "pomorskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.013611,
+          54.266389
+        ]
+      },
+      "properties": {
+        "number": 53,
+        "name": "Raduńskie",
+        "prng": "Jezioro Raduńskie Górne + Jezioro Raduńskie Dolne",
+        "prng_id": [
+          114157,
+          114156
+        ],
+        "region": "pomorskie",
+        "type": "jezioro",
+        "aliases": [
+          "Raduńskie Górne",
+          "Raduńskie Dolne"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.906389,
+          53.976111
+        ]
+      },
+      "properties": {
+        "number": 54,
+        "name": "Wdzydze",
+        "prng": "Wdzydze",
+        "prng_id": 144860,
+        "region": "pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5175,
+          53.785833
+        ]
+      },
+      "properties": {
+        "number": 55,
+        "name": "Charzykowskie",
+        "prng": "Jezioro Charzykowskie",
+        "prng_id": 15121,
+        "region": "pomorskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.977778,
+          53.355
+        ]
+      },
+      "properties": {
+        "number": 56,
+        "name": "Koronowskie",
+        "prng": "Jezioro Koronowskie",
+        "prng_id": 58502,
+        "region": "kujawsko-pomorskie",
+        "type": "sztuczny zbiornik wodny",
+        "aliases": [
+          "Zalew Koronowski"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.466389,
+          54.076111
+        ]
+      },
+      "properties": {
+        "number": 57,
+        "name": "Druzno",
+        "prng": "Druzno",
+        "prng_id": 26506,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": [
+          "Drużno"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.620556,
+          53.725833
+        ]
+      },
+      "properties": {
+        "number": 58,
+        "name": "Jeziorak",
+        "prng": "Jeziorak",
+        "prng_id": 46542,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.018889,
+          53.909167
+        ]
+      },
+      "properties": {
+        "number": 59,
+        "name": "Narie",
+        "prng": "Narie",
+        "prng_id": 85951,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.932778,
+          53.7
+        ]
+      },
+      "properties": {
+        "number": 60,
+        "name": "Drwęckie",
+        "prng": "Drwęckie Jezioro",
+        "prng_id": 26536,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.484444,
+          53.595556
+        ]
+      },
+      "properties": {
+        "number": 61,
+        "name": "Łańskie",
+        "prng": "Łańskie Jezioro",
+        "prng_id": 71331,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.558056,
+          53.493056
+        ]
+      },
+      "properties": {
+        "number": 62,
+        "name": "Omulew",
+        "prng": "Omulew",
+        "prng_id": 93150,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.865556,
+          53.870833
+        ]
+      },
+      "properties": {
+        "number": 63,
+        "name": "Dadaj",
+        "prng": "Dadaj",
+        "prng_id": 21196,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.927778,
+          53.641667
+        ]
+      },
+      "properties": {
+        "number": 64,
+        "name": "Sasek Wielki",
+        "prng": "Sasek Wielki",
+        "prng_id": 121005,
+        "region": "warmińsko-mazurskie",
+        "type": "jezioro",
+        "aliases": []
+      }
+    }
+  ]
+}
